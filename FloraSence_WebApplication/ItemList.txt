@@ -1,0 +1,8 @@
+ESP32-S3-N16R8 Development Board 
+Capacitive Soil Moisture Sensor 
+DHT11 Temperature & Humidity Sensor 
+KY-018 Photosensitive resistor Sensor Module 
+TFT SPI 128*160 Display 
+TTP223 Touch Sensor 
+KY-009 SMD 3 Colour LED Module
+Active Buzzer Module 
